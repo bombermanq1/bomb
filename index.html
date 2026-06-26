@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto del Diplomado de IA y Analisis de Datos sobre movilidad y accesibilidad en Manrique, realizado por Matthew Cano Uribe.">
+    <title>Proyecto Manrique | Matthew Cano Uribe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header fijo con identidad del proyecto y navegacion principal. -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegacion principal">
+            <a class="brand" href="index.html" aria-label="Inicio Proyecto Manrique">
+                <img class="brand-logo" src="imagenes/logo-itm.png" alt="Logo del ITM">
+                <span>
+                    <strong>Proyecto Manrique</strong>
+                    <small>Diplomado de IA y Analisis de Datos</small>
+                </span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="#quienes-somos">Quienes somos</a></li>
+                <li><a href="#problemas">Problemas</a></li>
+                <li><a href="#solucion">Solucion</a></li>
+                <li><a href="#cultura">Cultura</a></li>
+                <li><a href="contact.html">Reportar</a></li>
+            </ul>
+
+            <a class="nav-action" href="login.html">Iniciar sesion</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Banner principal con mensaje de concientizacion. -->
+        <section class="hero" aria-labelledby="hero-title">
+            <img src="imagenes/manrique-la45-operativo-4.jpg" alt="Corredor urbano de Manrique con movilidad activa y transporte publico" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow">Proyecto del Diplomado de IA y Analisis de Datos</p>
+                <h1 id="hero-title">Movilidad y accesibilidad en Manrique</h1>
+                <p>Este proyecto fue hecho por mi, Matthew Cano Uribe, como parte del diplomado. La idea es mostrar una problematica real de la Comuna 3 y proponer una forma sencilla de reportar problemas en andenes, rampas, cruces y espacio publico.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="register.html">Registrarse</a>
+                    <a class="btn btn-secondary" href="contact.html">Reportar un problema</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bloques informativos de la landing page. -->
+        <section class="section intro-grid" id="quienes-somos">
+            <div>
+                <p class="section-label">Quien soy</p>
+                <h2>Soy Matthew Cano Uribe y este es mi proyecto academico</h2>
+                <p>Estoy trabajando esta pagina para explicar, de una forma clara, los problemas de movilidad y accesibilidad que se viven en Manrique. No busca sonar como una empresa, sino como una propuesta hecha desde el aprendizaje y la observacion del barrio.</p>
+            </div>
+            <div class="highlight-box">
+                <span class="stat-number">ITM</span>
+                <p>Proyecto para el Diplomado de IA y Analisis de Datos, con enfoque en movilidad urbana y reporte ciudadano.</p>
+            </div>
+        </section>
+
+        <section class="section" id="problemas">
+            <div class="section-heading">
+                <p class="section-label">Lo que se observa en el sector</p>
+                <h2>Problemas de movilidad</h2>
+            </div>
+
+            <div class="card-grid">
+                <article class="info-card">
+                    <span class="card-icon">01</span>
+                    <h3>Andenes deteriorados</h3>
+                    <p>Huecos, desniveles y superficies irregulares aumentan el riesgo de caidas y obligan a caminar por la via.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-icon">02</span>
+                    <h3>Rampas insuficientes</h3>
+                    <p>La falta de rampas funcionales limita el desplazamiento de personas con movilidad reducida, coches y sillas de ruedas.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-icon">03</span>
+                    <h3>Obstaculos en la ruta</h3>
+                    <p>Vehiculos mal parqueados, ventas informales sin orden y elementos en el paso reducen la accesibilidad.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-icon">04</span>
+                    <h3>Cruces inseguros</h3>
+                    <p>La senalizacion debil y la velocidad vehicular dificultan cruzar con tranquilidad en puntos concurridos.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="solution-band" id="solucion">
+            <div class="solution-copy">
+                <p class="section-label">Mi propuesta</p>
+                <h2>Reportar problemas y organizarlos con ayuda de los datos</h2>
+                <p>La idea es que una persona pueda contar que problema vio, donde esta ubicado y por que afecta la movilidad. Mas adelante, esa informacion podria analizarse con herramientas de datos para identificar puntos criticos.</p>
+                <a class="btn btn-primary" href="contact.html">Crear reporte</a>
+            </div>
+            <div class="solution-steps" aria-label="Pasos de la solucion">
+                <div>
+                    <strong>1. Identificar</strong>
+                    <span>La comunidad reporta la ubicacion exacta del problema.</span>
+                </div>
+                <div>
+                    <strong>2. Clasificar</strong>
+                    <span>Se organiza por tipo: anden, rampa, cruce, obstaculo o cultura vial.</span>
+                </div>
+                <div>
+                    <strong>3. Gestionar</strong>
+                    <span>La informacion puede servir para hacer analisis y proponer mejoras.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section culture-section" id="cultura">
+            <div class="section-heading">
+                <p class="section-label">Cultura ciudadana</p>
+                <h2>Recomendaciones para una movilidad incluyente</h2>
+            </div>
+
+            <div class="recommendations">
+                <article>
+                    <h3>Respeta el anden</h3>
+                    <p>No estaciones motos, carros ni objetos que bloqueen el paso peatonal.</p>
+                </article>
+                <article>
+                    <h3>Prioriza al peaton</h3>
+                    <p>Reduce la velocidad en zonas residenciales, escolares y comerciales.</p>
+                </article>
+                <article>
+                    <h3>Cuida las rampas</h3>
+                    <p>Mantenlas libres para personas con discapacidad, adultos mayores y familias.</p>
+                </article>
+                <article>
+                    <h3>Reporta a tiempo</h3>
+                    <p>Informar un dano o barrera ayuda a prevenir accidentes y mejorar la ruta.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Llamado a la accion para registrar participacion ciudadana. -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div>
+                <p class="section-label">Participa</p>
+                <h2 id="cta-title">Tu reporte puede hacer mas segura una esquina</h2>
+                <p>Registrate para simular como funcionaria la participacion de la comunidad dentro del proyecto.</p>
+            </div>
+            <a class="btn btn-primary" href="register.html">Registrarse</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <a class="brand footer-brand" href="index.html">
+                <img class="brand-logo" src="imagenes/logo-itm.png" alt="Logo del ITM">
+                <span>
+                    <strong>Proyecto Manrique</strong>
+                    <small>Matthew Cano Uribe</small>
+                </span>
+            </a>
+            <p>Proyecto academico del Diplomado de IA y Analisis de Datos sobre movilidad y accesibilidad en la Comuna 3 - Manrique.</p>
+        </div>
+        <div>
+            <h2>Autor</h2>
+            <p>Matthew Cano Uribe</p>
+            <p>Institucion Universitaria ITM</p>
+            <p>Medellin, Colombia</p>
+        </div>
+        <div>
+            <h2>Redes sociales</h2>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="X">X</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

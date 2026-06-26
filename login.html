@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inicio de sesion del proyecto de Matthew Cano Uribe para el Diplomado de IA y Analisis de Datos.">
+    <title>Iniciar sesion | Proyecto Manrique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <!-- Navegacion compartida para mantener consistencia entre paginas. -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegacion principal">
+            <a class="brand" href="index.html" aria-label="Inicio Proyecto Manrique">
+                <img class="brand-logo" src="imagenes/logo-itm.png" alt="Logo del ITM">
+                <span>
+                    <strong>Proyecto Manrique</strong>
+                    <small>Diplomado de IA y Analisis de Datos</small>
+                </span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html#quienes-somos">Quienes somos</a></li>
+                <li><a href="index.html#problemas">Problemas</a></li>
+                <li><a href="contact.html">Reportar</a></li>
+            </ul>
+            <a class="nav-action" href="register.html">Registrarse</a>
+        </nav>
+    </header>
+
+    <!-- Formulario visual listo para conectarse con un backend. -->
+    <main class="form-shell">
+        <section class="form-card" aria-labelledby="login-title">
+            <p class="section-label">Proyecto academico</p>
+            <h1 id="login-title">Iniciar sesion</h1>
+            <p>Este formulario muestra como podria entrar un usuario al proyecto hecho por Matthew Cano Uribe.</p>
+
+            <form action="#" method="post">
+                <label for="email">Correo electronico</label>
+                <input type="email" id="email" name="email" placeholder="nombre@correo.com" autocomplete="email" required>
+
+                <label for="password">Contrasena</label>
+                <input type="password" id="password" name="password" placeholder="Ingresa tu contrasena" autocomplete="current-password" required>
+
+                <button class="btn btn-primary form-button" type="submit">Iniciar sesion</button>
+            </form>
+
+            <p class="form-note">No tienes cuenta? <a href="register.html">Registrate aqui</a></p>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario para reportar problemas de movilidad en el proyecto de Matthew Cano Uribe.">
+    <title>Reportar problema | Proyecto Manrique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <!-- Navegacion compartida para mantener consistencia entre paginas. -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegacion principal">
+            <a class="brand" href="index.html" aria-label="Inicio Proyecto Manrique">
+                <img class="brand-logo" src="imagenes/logo-itm.png" alt="Logo del ITM">
+                <span>
+                    <strong>Proyecto Manrique</strong>
+                    <small>Diplomado de IA y Analisis de Datos</small>
+                </span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html#problemas">Problemas</a></li>
+                <li><a href="index.html#solucion">Solucion</a></li>
+                <li><a href="index.html#cultura">Cultura</a></li>
+            </ul>
+            <a class="nav-action" href="register.html">Registrarse</a>
+        </nav>
+    </header>
+
+    <!-- Formulario para reportar problemas de movilidad y accesibilidad. -->
+    <main class="form-shell report-layout">
+        <section class="report-panel">
+            <p class="section-label">Reporte del proyecto</p>
+            <h1>Cuentanos que esta pasando en tu ruta</h1>
+            <p>Este formulario hace parte del proyecto academico de Matthew Cano Uribe. Sirve para simular como la comunidad podria reportar problemas de movilidad.</p>
+            <ul class="check-list">
+                <li>Incluye una direccion clara o punto de referencia.</li>
+                <li>Describe si afecta a peatones, adultos mayores o personas con discapacidad.</li>
+                <li>Evita compartir datos sensibles de terceros.</li>
+            </ul>
+        </section>
+
+        <section class="form-card" aria-labelledby="contact-title">
+            <h2 id="contact-title">Formulario de reporte</h2>
+            <form action="#" method="post">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" autocomplete="name" required>
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" autocomplete="email" required>
+
+                <label for="tipo">Tipo de problema</label>
+                <select id="tipo" name="tipo" required>
+                    <option value="">Selecciona una opcion</option>
+                    <option>Anden deteriorado</option>
+                    <option>Rampa insuficiente o bloqueada</option>
+                    <option>Obstaculo en espacio publico</option>
+                    <option>Cruce inseguro</option>
+                    <option>Falta de cultura ciudadana</option>
+                    <option>Otro</option>
+                </select>
+
+                <label for="ubicacion">Direccion o ubicacion</label>
+                <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej: Carrera 45 con calle 78" required>
+
+                <label for="descripcion">Descripcion</label>
+                <textarea id="descripcion" name="descripcion" rows="6" placeholder="Describe el problema con el mayor detalle posible" required></textarea>
+
+                <button class="btn btn-primary form-button" type="submit">Enviar reporte</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

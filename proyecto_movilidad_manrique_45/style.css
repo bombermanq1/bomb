@@ -1,0 +1,296 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef1f4;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid #cfd6df;
+    padding: 18px 6%;
+}
+
+.encabezado {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.encabezado img {
+    width: 95px;
+}
+
+h1 {
+    margin: 0;
+    color: #172a68;
+    font-size: 1.5rem;
+}
+
+.encabezado p {
+    margin: 4px 0 0;
+    color: #555;
+}
+
+nav {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+nav span {
+    background: #e8ecf2;
+    border: 1px solid #d4dbe5;
+    padding: 8px 13px;
+    border-radius: 4px;
+    color: #26334a;
+    font-weight: bold;
+}
+
+main {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.portada {
+    background: #17306b;
+    color: white;
+    margin: 26px 16px;
+    padding: 34px;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    gap: 28px;
+    border-radius: 4px;
+}
+
+.portada h2 {
+    font-size: 2.7rem;
+    line-height: 1.05;
+    margin: 10px 0;
+}
+
+.portada h3 {
+    color: #cbd8ff;
+    margin: 0 0 22px;
+}
+
+.portada p {
+    color: #f0f3ff;
+}
+
+.nota {
+    display: inline-block;
+    background: #e8f6ef;
+    color: #0f684f;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+aside {
+    background: white;
+    color: #222;
+    padding: 22px;
+    border-radius: 4px;
+}
+
+aside h3 {
+    margin-top: 0;
+    color: #17306b;
+}
+
+.bloque {
+    background: white;
+    margin: 18px 16px;
+    padding: 28px;
+    border: 1px solid #d8dee7;
+    border-radius: 4px;
+}
+
+.bloque h2 {
+    color: #17306b;
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.dos-columnas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+}
+
+.imagenes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: 18px;
+}
+
+figure {
+    margin: 0;
+    border: 1px solid #d8dee7;
+    background: #f7f8fa;
+}
+
+figure img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+figcaption {
+    padding: 10px;
+    font-size: 0.92rem;
+    color: #333;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0;
+    background: white;
+}
+
+th {
+    background: #17306b;
+    color: white;
+    text-align: left;
+}
+
+th,
+td {
+    border: 1px solid #cfd6df;
+    padding: 11px;
+}
+
+.datos {
+    background: #f3f7fb;
+    border-left: 5px solid #17306b;
+    padding: 16px;
+}
+
+.datos p {
+    margin: 8px 0;
+}
+
+.lista-propuesta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.lista-propuesta article {
+    border: 1px solid #d8dee7;
+    padding: 18px;
+    background: #f8fafc;
+}
+
+.lista-propuesta h3 {
+    margin-top: 0;
+    color: #17306b;
+}
+
+form {
+    display: grid;
+    gap: 14px;
+    max-width: 720px;
+}
+
+label {
+    display: grid;
+    gap: 6px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #bfc7d2;
+    border-radius: 4px;
+    font: inherit;
+}
+
+button {
+    background: #17306b;
+    color: white;
+    border: 0;
+    padding: 12px 18px;
+    border-radius: 4px;
+    font-weight: bold;
+    width: fit-content;
+}
+
+footer {
+    background: #172033;
+    color: white;
+    margin-top: 30px;
+    padding: 28px 6%;
+}
+
+footer p {
+    margin: 6px 0;
+}
+
+@media (max-width: 900px) {
+    .portada,
+    .dos-columnas,
+    .lista-propuesta {
+        grid-template-columns: 1fr;
+    }
+
+    .imagenes {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    header,
+    .portada,
+    .bloque {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .portada {
+        padding: 22px;
+    }
+
+    .portada h2 {
+        font-size: 2rem;
+    }
+
+    .encabezado {
+        align-items: flex-start;
+    }
+
+    .encabezado img {
+        width: 78px;
+    }
+
+    .imagenes {
+        grid-template-columns: 1fr;
+    }
+
+    nav span {
+        width: calc(50% - 4px);
+        text-align: center;
+    }
+}

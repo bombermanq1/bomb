@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Registro del proyecto de movilidad en Manrique realizado por Matthew Cano Uribe.">
+    <title>Registro | Proyecto Manrique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <!-- Navegacion compartida para mantener consistencia entre paginas. -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegacion principal">
+            <a class="brand" href="index.html" aria-label="Inicio Proyecto Manrique">
+                <img class="brand-logo" src="imagenes/logo-itm.png" alt="Logo del ITM">
+                <span>
+                    <strong>Proyecto Manrique</strong>
+                    <small>Diplomado de IA y Analisis de Datos</small>
+                </span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html#quienes-somos">Quienes somos</a></li>
+                <li><a href="index.html#solucion">Solucion</a></li>
+                <li><a href="contact.html">Reportar</a></li>
+            </ul>
+            <a class="nav-action" href="login.html">Iniciar sesion</a>
+        </nav>
+    </header>
+
+    <!-- Formulario de registro de usuarios de la plataforma. -->
+    <main class="form-shell">
+        <section class="form-card wide-form" aria-labelledby="register-title">
+            <p class="section-label">Proyecto academico</p>
+            <h1 id="register-title">Crear cuenta</h1>
+            <p>Completa tus datos para mostrar como seria el registro de usuarios en la propuesta.</p>
+
+            <form action="#" method="post" class="form-grid">
+                <div>
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="given-name" required>
+                </div>
+                <div>
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" autocomplete="family-name" required>
+                </div>
+                <div>
+                    <label for="correo">Correo</label>
+                    <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" autocomplete="email" required>
+                </div>
+                <div>
+                    <label for="telefono">Telefono</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="300 000 0000" autocomplete="tel" required>
+                </div>
+                <div>
+                    <label for="clave">Contrasena</label>
+                    <input type="password" id="clave" name="clave" placeholder="Crea una contrasena" autocomplete="new-password" required>
+                </div>
+                <div>
+                    <label for="confirmar">Confirmar contrasena</label>
+                    <input type="password" id="confirmar" name="confirmar" placeholder="Repite tu contrasena" autocomplete="new-password" required>
+                </div>
+
+                <button class="btn btn-primary form-button grid-full" type="submit">Registrarse</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
